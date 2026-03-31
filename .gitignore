@@ -1,0 +1,6 @@
+config.php
+data/phishing_feed.txt
+data/phishing_domains.txt
+install/installed.lock
+.DS_Store
+*.log
